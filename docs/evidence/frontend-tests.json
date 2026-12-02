@@ -1,0 +1,24 @@
+{
+  "command": "cd frontend; npm test",
+  "runner": "Vitest 4.1.11",
+  "result": "passed",
+  "testFiles": 1,
+  "passed": 9,
+  "failed": 0,
+  "durationSeconds": 3.59,
+  "scope": "UI tests with mocked HTTP and microphone boundaries; not real provider integration",
+  "tests": [
+    "supported generation configuration, selected image count and failed-job rendering",
+    "provider array and capabilities mapping",
+    "unavailable transcription disabled",
+    "source evidence and similarity rendering",
+    "microphone permission error",
+    "editable prompt and disabled image provider",
+    "registration password validation",
+    "protected-route unauthenticated isolation",
+    "session credentials and backend error propagation"
+  ],
+  "build": {"command": "npm run build", "result": "passed", "viteBuildSeconds": 10.92},
+  "dependencyAudit": {"command": "npm audit", "vulnerabilities": 0},
+  "reproducibleInstall": {"command": "npm ci", "result": "passed"}
+}

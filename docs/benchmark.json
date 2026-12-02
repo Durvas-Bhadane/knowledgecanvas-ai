@@ -1,0 +1,11 @@
+{
+  "name": "Geometry classroom demonstration",
+  "license": "Original project demonstration content; permission to copy and modify granted",
+  "source": "docs/sample-knowledge.md",
+  "measured_results": [],
+  "cases": [
+    {"id": "tetrahedron", "prompt": "Create a classroom illustration of a regular tetrahedron beside its net.", "expected_section": "Tetrahedron"},
+    {"id": "cube", "prompt": "Create a clear educational diagram showing the faces and edges of a cube.", "expected_section": "Cube"},
+    {"id": "cylinder", "prompt": "Illustrate a right circular cylinder beside its unfolded curved surface.", "expected_section": "Cylinder"}
+  ]
+}

@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="1110" viewBox="0 0 1640 1110" role="img" aria-labelledby="title desc"><title id="title">KnowledgeCanvas AI system architecture</title><desc id="desc">The React Studio connects to FastAPI using a session cookie. MongoDB holds documents, jobs and image metadata for a Python worker. Separate flows show speech transcription, document indexing using MiniLM, retrieval-augmented image generation and private delivery to the gallery.</desc><metadata>ISC License
+
+Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part of Feather (MIT). All other copyright (c) for Lucide are held by Lucide Contributors 2022.
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+</metadata><g font-family="Segoe UI, Arial, sans-serif"><rect x="0" y="0" width="1640" height="1110" fill="#f8fafc" stroke="none" stroke-width="1" rx="0"/>
+<rect x="0" y="0" width="1640" height="12" fill="#0e4575" stroke="none" stroke-width="1" rx="0"/>
+<text x="53" y="70" fill="#122f50" font-size="46" font-weight="700" text-anchor="start" letter-spacing="0" font-family="Georgia, Times New Roman, serif">KnowledgeCanvas AI</text>
+<path d="M574,38 L574,73" stroke="#aabdcf" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="601" y="69" fill="#122f50" font-size="39" font-weight="400" text-anchor="start" letter-spacing="0">System architecture</text>
+<text x="54" y="121" fill="#415971" font-size="23" font-weight="400" text-anchor="start" letter-spacing="0">Retrieval-augmented image generation from documents, text, and voice</text>
+<svg x="1002" y="110" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#15578c" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-blocks"><rect width="7" height="7" x="14" y="3" rx="1"></rect><path d="M10 21V8a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5a1 1 0 0 0-1-1H3"></path></svg>
+<text x="1030" y="126" fill="#15578c" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0">Application</text>
+<svg x="1173" y="110" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#62449a" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cpu"><rect width="16" height="16" x="4" y="4" rx="2"></rect><rect width="6" height="6" x="9" y="9" rx="1"></rect><path d="M15 2v2"></path><path d="M15 20v2"></path><path d="M2 15h2"></path><path d="M2 9h2"></path><path d="M20 15h2"></path><path d="M20 9h2"></path><path d="M9 2v2"></path><path d="M9 20v2"></path></svg>
+<text x="1201" y="126" fill="#62449a" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0">AI model</text>
+<svg x="1326" y="110" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#08675e" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-database"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5V19A9 3 0 0 0 21 19V5"></path><path d="M3 12A9 3 0 0 0 21 12"></path></svg>
+<text x="1354" y="126" fill="#08675e" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0">Persistent storage</text>
+<path d="M53,149 L1587,149" stroke="#cad7e1" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+<text x="53" y="196" fill="#122f50" font-size="29" font-weight="700" text-anchor="start" letter-spacing="0">Application components</text>
+<rect x="53" y="222" width="297" height="135" fill="#ffffff" stroke="#96bad5" stroke-width="1.6" rx="13"/>
+<rect x="70" y="239" width="48" height="48" fill="#e6f1fa" stroke="none" stroke-width="1" rx="12"/>
+<svg x="78" y="247" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#15578c" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-panels-top-left"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M3 9h18"></path><path d="M9 21V9"></path></svg>
+<text x="131" y="255" fill="#15578c" font-size="13" font-weight="700" text-anchor="start" letter-spacing="1.6">BROWSER</text>
+<text x="131" y="284" fill="#122f50" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0">React Studio</text>
+<text x="72" y="316" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Text, voice, and uploads</text>
+<text x="72" y="341" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Image gallery and history</text>
+<rect x="445" y="222" width="295" height="135" fill="#ffffff" stroke="#96bad5" stroke-width="1.6" rx="13"/>
+<rect x="462" y="239" width="48" height="48" fill="#e6f1fa" stroke="none" stroke-width="1" rx="12"/>
+<svg x="470" y="247" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#15578c" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-server"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"></rect><rect width="20" height="8" x="2" y="14" rx="2" ry="2"></rect><line x1="6" x2="6.01" y1="6" y2="6"></line><line x1="6" x2="6.01" y1="18" y2="18"></line></svg>
+<text x="523" y="255" fill="#15578c" font-size="13" font-weight="700" text-anchor="start" letter-spacing="1.6">PYTHON API</text>
+<text x="523" y="284" fill="#122f50" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0">FastAPI</text>
+<text x="464" y="316" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Checks session ownership</text>
+<text x="464" y="341" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Handles uploads and requests</text>
+<rect x="835" y="222" width="316" height="135" fill="#ffffff" stroke="#93c6ba" stroke-width="1.6" rx="13"/>
+<rect x="852" y="239" width="48" height="48" fill="#dff3ec" stroke="none" stroke-width="1" rx="12"/>
+<svg x="860" y="247" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#08675e" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-database"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5V19A9 3 0 0 0 21 19V5"></path><path d="M3 12A9 3 0 0 0 21 12"></path></svg>
+<text x="913" y="255" fill="#08675e" font-size="13" font-weight="700" text-anchor="start" letter-spacing="1.6">LOCAL DATABASE</text>
+<text x="913" y="284" fill="#122f50" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0">MongoDB</text>
+<text x="854" y="316" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Jobs, sources, and vectors</text>
+<text x="854" y="341" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Sessions and image metadata</text>
+<rect x="1266" y="222" width="321" height="135" fill="#ffffff" stroke="#96bad5" stroke-width="1.6" rx="13"/>
+<rect x="1283" y="239" width="48" height="48" fill="#e6f1fa" stroke="none" stroke-width="1" rx="12"/>
+<svg x="1291" y="247" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#15578c" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-microchip"><path d="M18 12h2"></path><path d="M18 16h2"></path><path d="M18 20h2"></path><path d="M18 4h2"></path><path d="M18 8h2"></path><path d="M4 12h2"></path><path d="M4 16h2"></path><path d="M4 20h2"></path><path d="M4 4h2"></path><path d="M4 8h2"></path><path d="M8 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2h-1.5c-.276 0-.494.227-.562.495a2 2 0 0 1-3.876 0C9.994 2.227 9.776 2 9.5 2z"></path></svg>
+<text x="1344" y="255" fill="#15578c" font-size="13" font-weight="700" text-anchor="start" letter-spacing="1.6">BACKGROUND PROCESS</text>
+<text x="1344" y="284" fill="#122f50" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0">Python worker</text>
+<text x="1285" y="316" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Claims queued jobs</text>
+<text x="1285" y="341" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Indexes files and creates images</text>
+<text x="397.5" y="263" fill="#415971" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="0">Session</text>
+<text x="397.5" y="283" fill="#415971" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="0">cookie</text>
+<path d="M358,304 L437,304" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M430,299 L437,304" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M430,309 L437,304" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M365,299 L358,304" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M365,309 L358,304" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<text x="787.5" y="263" fill="#415971" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="0">Read /</text>
+<text x="787.5" y="283" fill="#415971" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="0">write</text>
+<path d="M748,304 L827,304" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M820,299 L827,304" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M820,309 L827,304" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M755,299 L748,304" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M755,309 L748,304" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<text x="1208.5" y="263" fill="#415971" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="0">Claim /</text>
+<text x="1208.5" y="283" fill="#415971" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="0">update</text>
+<path d="M1159,304 L1258,304" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M1251,299 L1258,304" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M1251,309 L1258,304" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M1166,299 L1159,304" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M1166,309 L1159,304" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<text x="53" y="411" fill="#122f50" font-size="29" font-weight="700" text-anchor="start" letter-spacing="0">Data and model flows</text>
+<rect x="53" y="434" width="1534" height="137" fill="#ffffff" stroke="#cad7e1" stroke-width="1.25" rx="10"/>
+<rect x="54" y="435" width="229" height="135" fill="#edf3f8" stroke="none" stroke-width="1" rx="9"/>
+<rect x="273" y="435" width="10" height="135" fill="#edf3f8" stroke="none" stroke-width="1" rx="0"/>
+<path d="M283,435 L283,570" stroke="#cad7e1" stroke-width="1" fill="none" stroke-linecap="round"/>
+<svg x="71" y="452" xmlns="http://www.w3.org/2000/svg" width="29" height="29" viewBox="0 0 24 24" fill="none" stroke="#15578c" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mic"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><line x1="12" x2="12" y1="19" y2="22"></line></svg>
+<text x="71" y="506" fill="#122f50" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">Prompt input</text>
+<text x="71" y="533" fill="#415971" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0">React Studio</text>
+<text x="71" y="555" fill="#415971" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0">and FastAPI</text>
+<rect x="306" y="451" width="40" height="40" fill="#e6f1fa" stroke="none" stroke-width="1" rx="9"/>
+<svg x="313" y="458" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#15578c" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-audio-lines"><path d="M2 10v3"></path><path d="M6 6v11"></path><path d="M10 3v18"></path><path d="M14 8v7"></path><path d="M18 5v13"></path><path d="M22 10v3"></path></svg>
+<text x="356" y="479" fill="#122f50" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0">Voice input</text>
+<text x="306" y="517" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Record speech or</text>
+<text x="306" y="543" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">upload an audio clip.</text>
+<rect x="630" y="451" width="40" height="40" fill="#f1eaf9" stroke="none" stroke-width="1" rx="9"/>
+<svg x="637" y="458" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#62449a" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-speech"><path d="M8.8 20v-4.1l1.9.2a2.3 2.3 0 0 0 2.164-2.1V8.3A5.37 5.37 0 0 0 2 8.25c0 2.8.656 3.054 1 4.55a5.77 5.77 0 0 1 .029 2.758L2 20"></path><path d="M19.8 17.8a7.5 7.5 0 0 0 .003-10.603"></path><path d="M17 15a3.5 3.5 0 0 0-.025-4.975"></path></svg>
+<text x="680" y="479" fill="#122f50" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0">Speech-to-text</text>
+<text x="630" y="517" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">The speech model returns</text>
+<text x="630" y="543" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">a transcript to the editor.</text>
+<rect x="954" y="451" width="40" height="40" fill="#e6f1fa" stroke="none" stroke-width="1" rx="9"/>
+<svg x="961" y="458" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#15578c" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-pen"><path d="M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path><path d="M18.375 2.625a1 1 0 0 1 3 3l-9.013 9.014a2 2 0 0 1-.853.505l-2.873.84a.5.5 0 0 1-.62-.62l.84-2.873a2 2 0 0 1 .506-.852z"></path></svg>
+<text x="1004" y="479" fill="#122f50" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0">Prompt editor</text>
+<text x="954" y="517" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Review the transcript or</text>
+<text x="954" y="543" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">write an instruction.</text>
+<rect x="1278" y="451" width="40" height="40" fill="#e6f1fa" stroke="none" stroke-width="1" rx="9"/>
+<svg x="1285" y="458" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#15578c" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-keyboard"><path d="M10 8h.01"></path><path d="M12 12h.01"></path><path d="M14 8h.01"></path><path d="M16 12h.01"></path><path d="M18 8h.01"></path><path d="M6 8h.01"></path><path d="M7 16h10"></path><path d="M8 12h.01"></path><rect width="20" height="16" x="2" y="4" rx="2"></rect></svg>
+<text x="1328" y="479" fill="#122f50" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0">Typed input</text>
+<text x="1278" y="517" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Enter a prompt directly</text>
+<text x="1278" y="543" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">in the same editor.</text>
+<path d="M580,474 L617,474" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M610,469 L617,474" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M610,479 L617,474" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M904,474 L941,474" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M934,469 L941,474" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M934,479 L941,474" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M1228,474 L1265,474" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M1235,469 L1228,474" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M1235,479 L1228,474" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<rect x="53" y="586" width="1534" height="137" fill="#ffffff" stroke="#cad7e1" stroke-width="1.25" rx="10"/>
+<rect x="54" y="587" width="229" height="135" fill="#edf3f8" stroke="none" stroke-width="1" rx="9"/>
+<rect x="273" y="587" width="10" height="135" fill="#edf3f8" stroke="none" stroke-width="1" rx="0"/>
+<path d="M283,587 L283,722" stroke="#cad7e1" stroke-width="1" fill="none" stroke-linecap="round"/>
+<svg x="71" y="604" xmlns="http://www.w3.org/2000/svg" width="29" height="29" viewBox="0 0 24 24" fill="none" stroke="#15578c" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-files"><path d="M20 7h-3a2 2 0 0 1-2-2V2"></path><path d="M9 18a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h7l4 4v10a2 2 0 0 1-2 2Z"></path><path d="M3 7.6v12.8A1.6 1.6 0 0 0 4.6 22h9.8"></path></svg>
+<text x="71" y="658" fill="#122f50" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">Index documents</text>
+<text x="71" y="685" fill="#415971" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0">API upload, then</text>
+<text x="71" y="707" fill="#415971" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0">background worker</text>
+<rect x="306" y="603" width="40" height="40" fill="#dff3ec" stroke="none" stroke-width="1" rx="9"/>
+<svg x="313" y="610" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#08675e" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder-lock"><rect width="8" height="5" x="14" y="17" rx="1"></rect><path d="M10 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v2.5"></path><path d="M20 17v-2a2 2 0 1 0-4 0v2"></path></svg>
+<text x="356" y="631" fill="#122f50" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0">Private uploads</text>
+<text x="306" y="669" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Store original PDF, DOCX,</text>
+<text x="306" y="695" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">TXT, or Markdown files.</text>
+<rect x="630" y="603" width="40" height="40" fill="#e6f1fa" stroke="none" stroke-width="1" rx="9"/>
+<svg x="637" y="610" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#15578c" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scan-text"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><path d="M7 8h8"></path><path d="M7 12h10"></path><path d="M7 16h6"></path></svg>
+<text x="680" y="631" fill="#122f50" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0">Text extraction</text>
+<text x="630" y="669" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Parse each document and</text>
+<text x="630" y="695" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">split it into passages.</text>
+<rect x="954" y="603" width="40" height="40" fill="#f1eaf9" stroke="none" stroke-width="1" rx="9"/>
+<svg x="961" y="610" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#62449a" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-waypoints"><circle cx="12" cy="4.5" r="2.5"></circle><path d="m10.2 6.3-3.9 3.9"></path><circle cx="4.5" cy="12" r="2.5"></circle><path d="M7 12h10"></path><circle cx="19.5" cy="12" r="2.5"></circle><path d="m13.8 17.7 3.9-3.9"></path><circle cx="12" cy="19.5" r="2.5"></circle></svg>
+<text x="1004" y="631" fill="#122f50" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0">MiniLM encoder</text>
+<text x="954" y="669" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Encode each passage as a</text>
+<text x="954" y="695" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">384-dimensional vector.</text>
+<rect x="1278" y="603" width="40" height="40" fill="#dff3ec" stroke="none" stroke-width="1" rx="9"/>
+<svg x="1285" y="610" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#08675e" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-database"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5V19A9 3 0 0 0 21 19V5"></path><path d="M3 12A9 3 0 0 0 21 12"></path></svg>
+<text x="1328" y="631" fill="#122f50" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0">Stored passages</text>
+<text x="1278" y="669" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Save text, vectors, and source</text>
+<text x="1278" y="695" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">references in MongoDB.</text>
+<path d="M580,626 L617,626" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M610,621 L617,626" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M610,631 L617,626" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M904,626 L941,626" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M934,621 L941,626" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M934,631 L941,626" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M1228,626 L1265,626" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M1258,621 L1265,626" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M1258,631 L1265,626" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<rect x="53" y="738" width="1534" height="137" fill="#ffffff" stroke="#cad7e1" stroke-width="1.25" rx="10"/>
+<rect x="54" y="739" width="229" height="135" fill="#edf3f8" stroke="none" stroke-width="1" rx="9"/>
+<rect x="273" y="739" width="10" height="135" fill="#edf3f8" stroke="none" stroke-width="1" rx="0"/>
+<path d="M283,739 L283,874" stroke="#cad7e1" stroke-width="1" fill="none" stroke-linecap="round"/>
+<svg x="71" y="756" xmlns="http://www.w3.org/2000/svg" width="29" height="29" viewBox="0 0 24 24" fill="none" stroke="#15578c" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-workflow"><rect width="8" height="8" x="3" y="3" rx="2"></rect><path d="M7 11v4a2 2 0 0 0 2 2h4"></path><rect width="8" height="8" x="13" y="13" rx="2"></rect></svg>
+<text x="71" y="810" fill="#122f50" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">RAG generation</text>
+<text x="71" y="837" fill="#415971" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0">Background worker</text>
+<text x="71" y="859" fill="#415971" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0">with model providers</text>
+<rect x="306" y="755" width="40" height="40" fill="#e6f1fa" stroke="none" stroke-width="1" rx="9"/>
+<svg x="313" y="762" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#15578c" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scan-search"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><circle cx="12" cy="12" r="3"></circle><path d="m16 16-1.9-1.9"></path></svg>
+<text x="356" y="783" fill="#122f50" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0">Passage retrieval</text>
+<text x="306" y="821" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Rank the user’s indexed text</text>
+<text x="306" y="847" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">by cosine similarity in Python.</text>
+<rect x="630" y="755" width="40" height="40" fill="#f1eaf9" stroke="none" stroke-width="1" rx="9"/>
+<svg x="637" y="762" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#62449a" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wand-sparkles"><path d="m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72"></path><path d="m14 7 3 3"></path><path d="M5 6v4"></path><path d="M19 14v4"></path><path d="M10 2v2"></path><path d="M7 8H3"></path><path d="M21 16h-4"></path><path d="M11 3H9"></path></svg>
+<text x="680" y="783" fill="#122f50" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0">Prompt refinement</text>
+<text x="630" y="821" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Combine the instruction</text>
+<text x="630" y="847" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">and retrieved passages.</text>
+<rect x="954" y="755" width="40" height="40" fill="#f1eaf9" stroke="none" stroke-width="1" rx="9"/>
+<svg x="961" y="762" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#62449a" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-image-plus"><path d="M16 5h6"></path><path d="M19 2v6"></path><path d="M21 11.5V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7.5"></path><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path><circle cx="9" cy="9" r="2"></circle></svg>
+<text x="1004" y="783" fill="#122f50" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0">Image generator</text>
+<text x="954" y="821" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Send the prepared prompt</text>
+<text x="954" y="847" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">to the selected image model.</text>
+<rect x="1278" y="755" width="40" height="40" fill="#dff3ec" stroke="none" stroke-width="1" rx="9"/>
+<svg x="1285" y="762" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#08675e" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-image"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><circle cx="10" cy="12" r="2"></circle><path d="m20 17-1.296-1.296a2.41 2.41 0 0 0-3.408 0L9 22"></path></svg>
+<text x="1328" y="783" fill="#122f50" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0">Validated PNG</text>
+<text x="1278" y="821" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Decode and check the image,</text>
+<text x="1278" y="847" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">then save it in private storage.</text>
+<path d="M580,778 L617,778" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M610,773 L617,778" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M610,783 L617,778" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M904,778 L941,778" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M934,773 L941,778" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M934,783 L941,778" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M1228,778 L1265,778" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M1258,773 L1265,778" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M1258,783 L1265,778" stroke="#53738c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<svg x="305" y="890" xmlns="http://www.w3.org/2000/svg" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#15578c" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-git-fork"><circle cx="12" cy="18" r="3"></circle><circle cx="6" cy="6" r="3"></circle><circle cx="18" cy="6" r="3"></circle><path d="M18 9v2c0 .6-.4 1-1 1H7c-.6 0-1-.4-1-1V9"></path><path d="M12 12v3"></path></svg>
+<text x="340" y="908" fill="#415971" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Direct generation skips retrieval. A reviewed RAG prompt reuses its saved source passages.</text>
+<rect x="53" y="950" width="1534" height="112" fill="#123d60" stroke="none" stroke-width="1" rx="14"/>
+<svg x="76" y="971" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#a6e2e2" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-images"><path d="M18 22H4a2 2 0 0 1-2-2V6"></path><path d="m22 13-1.296-1.296a2.41 2.41 0 0 0-3.408 0L11 18"></path><circle cx="12" cy="8" r="2"></circle><rect width="16" height="16" x="6" y="2" rx="2"></rect></svg>
+<text x="128" y="1001" fill="#ffffff" font-size="28" font-weight="700" text-anchor="start" letter-spacing="0">Image delivery</text>
+<text x="129" y="1033" fill="#c2dbe8" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">After generation</text>
+<svg x="420" y="991" xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#a6e2e2" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder-closed"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"></path><path d="M2 10h20"></path></svg>
+<text x="463" y="1016" fill="#ffffff" font-size="22" font-weight="600" text-anchor="start" letter-spacing="0">Private PNG + job record</text>
+<svg x="859" y="991" xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#a6e2e2" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-lock-keyhole"><circle cx="12" cy="16" r="1"></circle><rect x="3" y="10" width="18" height="12" rx="2"></rect><path d="M7 10V7a5 5 0 0 1 10 0v3"></path></svg>
+<text x="902" y="1016" fill="#ffffff" font-size="22" font-weight="600" text-anchor="start" letter-spacing="0">Authenticated API</text>
+<svg x="1251" y="991" xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#a6e2e2" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gallery-horizontal-end"><path d="M2 7v10"></path><path d="M6 5v14"></path><rect width="12" height="18" x="10" y="3" rx="2"></rect></svg>
+<text x="1294" y="1016" fill="#ffffff" font-size="22" font-weight="600" text-anchor="start" letter-spacing="0">Gallery and history</text>
+<path d="M735,1005 L817,1005" stroke="#a6ccdf" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M810,1000 L817,1005" stroke="#a6ccdf" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M810,1010 L817,1005" stroke="#a6ccdf" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M1121,1005 L1207,1005" stroke="#a6ccdf" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M1200,1000 L1207,1005" stroke="#a6ccdf" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M1200,1010 L1207,1005" stroke="#a6ccdf" stroke-width="2.2" fill="none" stroke-linecap="round"/></g></svg>

@@ -1,0 +1,34 @@
+{
+  "artifactType": "manually_transcribed_run_summary",
+  "notNativePlaywrightReport": true,
+  "provenance": "Summary transcribed from the actual successful Playwright terminal output on 2026-10-13. The requested native JSON reporter file was not produced. frontend/test-results/.last-run.json independently records status passed and an empty failedTests list.",
+  "commandExecuted": "$env:API_PROXY_TARGET='http://127.0.0.1:8001'; $env:E2E_PORT='5174'; $env:PLAYWRIGHT_JSON_OUTPUT_NAME='../docs/evidence/browser-tests.json'; npm run test:e2e -- --reporter=list,json",
+  "effectiveTestCommand": "playwright test",
+  "runner": "Playwright",
+  "result": "passed",
+  "passed": 2,
+  "failed": 0,
+  "durationSeconds": 13.7,
+  "frontendUrl": "http://localhost:5174",
+  "backendProxyTarget": "http://127.0.0.1:8001",
+  "tests": [
+    {
+      "name": "real API registration, persisted KB upload, honest unavailable provider, logout protection",
+      "result": "passed",
+      "durationSeconds": 6.9,
+      "scope": "Real backend registration, dashboard, knowledge-base creation, TXT upload and persistence after reload, document inspection, disabled unavailable image/transcription providers, mobile sidebar and horizontal-overflow checks, saved preference reuse in Studio, light/dark theme switching, empty gallery, logout, protected-route redirect, and test-account cleanup requests."
+    },
+    {
+      "name": "mobile landing and sign-in navigation",
+      "result": "passed",
+      "durationSeconds": 2.4,
+      "scope": "Mobile landing rendering and overflow check, registration navigation, and desktop landing screenshot."
+    }
+  ],
+  "limitations": [
+    "No HTTP provider mocks were used in this browser run.",
+    "No real embedding, transcription, LLM enhancement, or generated image success was verified by this browser suite.",
+    "Unavailable-provider handling was verified; this is not proof of a complete RAG success path.",
+    "Earlier attempts failed because of an unrelated service on port 5173, a subsequently fixed CSS parse issue, and a backend restart. This summary reports the final successful run only."
+  ]
+}

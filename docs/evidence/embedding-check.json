@@ -1,0 +1,11 @@
+{
+  "date": "2026-10-13",
+  "execution": "python scripts/verify_embeddings.py",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "shape": [3, 384],
+  "related_similarity": 0.785799503326416,
+  "unrelated_similarity": -0.08111543208360672,
+  "inferenceAndModelLoadSeconds": 0.785,
+  "result": "passed",
+  "scope": "Real CPU embedding inference only; not PostgreSQL retrieval or application ingestion."
+}

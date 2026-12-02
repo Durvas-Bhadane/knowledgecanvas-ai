@@ -1,0 +1,6 @@
+{
+  "scope": "Real configured services; no mocks",
+  "checks": [],
+  "passed": false,
+  "error": "Real integration requires PostgreSQL with pgvector; SQLite is not accepted."
+}

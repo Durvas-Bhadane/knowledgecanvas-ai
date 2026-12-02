@@ -1,0 +1,172 @@
+{
+  "checks": [
+    {
+      "check": "GET /health",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "GET /ready",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "GET /auth/me -> 401",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "POST /auth/register -> 201",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "session cookie is HttpOnly",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "POST /auth/register -> 201",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "session cookie is HttpOnly",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "POST /knowledge-bases -> 403",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "POST /knowledge-bases -> 201",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "GET /knowledge-bases/5ef86500-c836-4739-a373-c3d904603c15 -> 404",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "PATCH /knowledge-bases/5ef86500-c836-4739-a373-c3d904603c15 -> 404",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "PATCH /knowledge-bases/5ef86500-c836-4739-a373-c3d904603c15 -> 200",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "POST /auth/logout -> 204",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "GET /auth/me -> 401",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "POST /auth/login -> 200",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "GET /knowledge-bases/5ef86500-c836-4739-a373-c3d904603c15 -> 200",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "knowledge base survives logout/login",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "POST /knowledge-bases/5ef86500-c836-4739-a373-c3d904603c15/documents -> 415",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "POST /knowledge-bases/5ef86500-c836-4739-a373-c3d904603c15/documents -> 202",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "GET /documents/7614445d-c8ae-4e5d-bd2c-8cc4efc36153 -> 404",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "GET /documents/7614445d-c8ae-4e5d-bd2c-8cc4efc36153 -> 200",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "GET /documents/7614445d-c8ae-4e5d-bd2c-8cc4efc36153 -> 200",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "GET /documents/7614445d-c8ae-4e5d-bd2c-8cc4efc36153 -> 200",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "GET /documents/7614445d-c8ae-4e5d-bd2c-8cc4efc36153 -> 200",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "worker consumes queued upload",
+      "passed": true,
+      "details": "INDEXED"
+    },
+    {
+      "check": "worker extracted actual uploaded content",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "GET /models/status -> 200",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "GET /admin/overview -> 403",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "POST /auth/refresh -> 200",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "DELETE /documents/7614445d-c8ae-4e5d-bd2c-8cc4efc36153 -> 204",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "DELETE /knowledge-bases/5ef86500-c836-4739-a373-c3d904603c15 -> 204",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "DELETE /users/me -> 204",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "DELETE /users/me -> 204",
+      "passed": true,
+      "details": null
+    }
+  ],
+  "passed": 33,
+  "failed": 0,
+  "scope": "Actual HTTP API + worker; provider-unavailable branch. No paid inference."
+}

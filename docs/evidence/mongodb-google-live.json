@@ -1,0 +1,12 @@
+{
+  "scope": "Real configured services; no mocks",
+  "checks": [
+    "Document extracted, embedded, persisted and indexed",
+    "Actual cosine search of MongoDB persisted embeddings returns uploaded document chunks",
+    "Real audio transcription returned nonempty text (accuracy requires listening)",
+    "Actual LLM response validated with retrieved evidence"
+  ],
+  "passed": false,
+  "error": "Google quota or rate limit reached. Check Google AI Studio quota/billing and retry manually later.",
+  "cleanup": "Disposable account deleted; storage deletion is durable/retried."
+}

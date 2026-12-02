@@ -1,0 +1,9 @@
+{
+  "scope": "Real configured services; no mocks",
+  "checks": [
+    "Document extracted, embedded, persisted and indexed",
+    "Actual cosine search of MongoDB persisted embeddings returns uploaded document chunks"
+  ],
+  "passed": true,
+  "cleanup": "Disposable account deleted; storage deletion is durable/retried."
+}

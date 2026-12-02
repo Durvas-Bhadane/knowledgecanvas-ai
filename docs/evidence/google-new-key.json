@@ -1,0 +1,13 @@
+{
+  "date": "2026-10-13",
+  "credential": "Replaced privately in ignored backend/.env; value omitted",
+  "model": "gemini-3.1-flash-image",
+  "attempts": 2,
+  "image_generated": false,
+  "http_status": 429,
+  "quota_type": "free_tier",
+  "request_quota_limit": 0,
+  "input_token_quota_limit": 0,
+  "required_action": "Resolve model quota/billing on the Google project; key replacement alone did not fix it.",
+  "scope": "Direct real image API diagnostics. Full RAG image success cannot be verified while image quota is zero."
+}
